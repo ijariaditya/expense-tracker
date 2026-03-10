@@ -1,0 +1,49 @@
+body{
+background-color:#f0f2f5;
+display:flex;
+align-items:center;
+justify-content:center;
+min-height:100vh;
+}
+
+.card{
+width:100%;
+max-width:420px;
+border:none;
+border-radius:12px;
+box-shadow:0 4px 20px rgba(0,0,0,0.1);
+}
+
+.card-header{
+background-color:#4f46e5;
+color:white;
+text-align:center;
+border-radius:12px 12px 0 0 !important;
+padding:20px;
+font-size:1.3rem;
+font-weight:600;
+}
+
+.nav-tabs .nav-link{
+color:#4f46e5;
+font-weight:500;
+}
+
+.nav-tabs .nav-link.active{
+color:#4f46e5;
+font-weight:700;
+border-bottom:2px solid #4f46e5;
+}
+
+.btn-primary{
+background-color:#4f46e5;
+border:none;
+}
+
+.btn-primary:hover{
+background-color:#4338ca;
+}
+
+#message{
+display:none;
+}
